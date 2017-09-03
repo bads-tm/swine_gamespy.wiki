@@ -1,6 +1,6 @@
 To build and run you need a linux powered system...
 
-**You need**
+# **You need**
 
 Linux PC (Ubuntu Powered for best)
 
@@ -15,7 +15,9 @@ $ sudo add-apt-repository ppa:maxmind/ppa
 $ sudo aptitude update
 $ sudo aptitude install libgeoip1 libgeoip-dev geoip-bin```
 
-**Build using**
+```sudo apt-get install liblua5.1-0-dev```
+
+# **Build using**
 ``make -f Makefile``
 
 tbc
