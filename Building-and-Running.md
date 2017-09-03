@@ -21,7 +21,9 @@ You Need lua (lua.h)
 sudo apt-get install lua5.2
 sudo apt-get install liblua5.2-dev
 ```
-
+And MySQL
+```sudo apt-get install mysql-server
+sudo mysql_secure_installation```
 
 # **Build using**
 ``make -f Makefile``
