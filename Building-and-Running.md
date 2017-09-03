@@ -1,10 +1,7 @@
-
-***
-To build and run you need a linux powered system...
-
 # **You need**
 
 Linux PC (Ubuntu Powered for best)
+
 Possibly development tools installed...
 
 mysql (``sudo apt-get install libmysqlclient-dev``)
@@ -15,9 +12,11 @@ mysql (``sudo apt-get install libmysqlclient-dev``)
 ```
 sudo add-apt-repository ppa:maxmind/ppa
 sudo aptitude update
-sudo aptitude install libgeoip1 libgeoip-dev geoip-bin```
+sudo aptitude install libgeoip1 libgeoip-dev geoip-bin
+```
 
 You Need lua (lua.h)
+
 ```
 sudo apt-get install liblua5.1-0-dev
 sudo apt-get install lua5.2
@@ -32,14 +31,18 @@ sudo mysql_secure_installation
 ```
 
 # **Build using**
+
 ``make -f Makefile``
 
 # Running
+
 ``sudo ./openspy``
 
+in the place where you downloaded /openspy foler
 make sure you have set up openspy.cfg and it uses same password!
 
 but before do this
+
 ```
 sudo mysql -u root -p
 CREATE DATABASE GameTracker;
