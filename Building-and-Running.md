@@ -14,7 +14,11 @@ $ sudo aptitude update
 $ sudo aptitude install libgeoip1 libgeoip-dev geoip-bin```
 
 You Need lua (lua.h)
-```sudo apt-get install liblua5.1-0-dev```
+```sudo apt-get install liblua5.1-0-dev
+sudo apt-get install lua5.2
+sudo apt-get install liblua5.2-dev
+```
+
 
 # **Build using**
 ``make -f Makefile``
