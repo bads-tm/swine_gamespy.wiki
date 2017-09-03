@@ -38,3 +38,11 @@ sudo mysql_secure_installation
 ``sudo ./openspy``
 
 make sure you have set up openspy.cfg and it uses same password!
+
+but before do this
+```
+sudo mysql -u root -p
+CREATE DATABASE GameTracker;
+sudo mysql -u username -p database_name < file.sql
+sudo mysql -p GameTracker < GameTracker.sql
+```
