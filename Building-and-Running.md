@@ -7,7 +7,9 @@ To build and run you need a linux powered system...
 Linux PC (Ubuntu Powered for best)
 Possibly development tools installed...
 mysql (``sudo apt-get install libmysqlclient-dev``)
+
 -GeoIP (original req) ``https://raw.githubusercontent.com/maxmind/geoip-api-c/master/libGeoIP/GeoIP.h``-
+
 **GeoIPInstallation**
 $ sudo add-apt-repository ppa:maxmind/ppa
 $ sudo aptitude update
