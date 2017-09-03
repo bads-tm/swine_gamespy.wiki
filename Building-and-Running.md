@@ -7,11 +7,13 @@ Linux PC (Ubuntu Powered for best)
 mysql (``sudo apt-get install libmysqlclient-dev``)
 
 GeoIP (original req) ``https://raw.githubusercontent.com/maxmind/geoip-api-c/master/libGeoIP/GeoIP.h`` 
+
 or GeoIPInstallation
-``
+
+```
 $ sudo add-apt-repository ppa:maxmind/ppa
 $ sudo aptitude update
-$ sudo aptitude install libgeoip1 libgeoip-dev geoip-bin``
+$ sudo aptitude install libgeoip1 libgeoip-dev geoip-bin```
 
 **Build using**
 ``make -f Makefile``
