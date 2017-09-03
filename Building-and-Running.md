@@ -34,4 +34,7 @@ sudo mysql_secure_installation
 # **Build using**
 ``make -f Makefile``
 
-tbc
+# Running
+``sudo ./openspy``
+
+make sure you have set up openspy.cfg and it uses same password!
